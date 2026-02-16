@@ -1,19 +1,18 @@
-# Market Regime Clustering
+# Market scenarios generation
 
 ## Description
 
-Market Regime Clustering using Wasserstein K-Means (Hovarth, Issa, Miguruza, 2021). This project implements original univariate clustering based on Wasserstein distance. It also adds multivariate clustering and compares results with statistical breakpoint tests.
+Market scenario generation using Deep Learning models (TimeDiff and TimeGan). Can be used for
 
-## Testing
+1. Synthetic data generation (trading strategies validation, forecasting model analysis)
+2. Scenario forecasting (risk management, portfolio optimization)
 
-We test the validity of breaks in proposed by the clusterization in two ways:
+You can see more details in the attached pdf
 
-1. Using Chow test (for levels), Levene test (for variance) and Kolmogorov-Smirnov test to check whether the distribution changes
-2. Comparing the results with the QLR test for unknown-date breakpoint detection (Andrews, 1993; Bai and Perron, 2003)
 
 ## Bibliography
 
-1. Horvath, B., Issa, Z., & Muguruza, A. (2021). Clustering market regimes using the Wasserstein distance. arXiv:2110.11848 [q-fin.CP]. https://arxiv.org/abs/2110.11848
-2. Bai, J., and Perron, P. (2003). Computation and analysis of multiple structural change models. Journal of Applied Econometrics, 18(1), 1–22.
-3. Donald W. K. Andrews (1993). Tests for parameter instability and structural change with unknown change point. Econometrica, 61(4), 821–856
+1. Salinas, D., Flunkert, V., Gasthaus, J., & Januschowski, T. (2020). DeepAR: Probabilistic forecasting with autoregressive recurrent networks. International Journal of Forecasting, 36 (3), 1181–1191
+2. Yoon, J., Jarrett, D., & van der Schaar, M. (2019). Time-series Generative Adversarial Networks. In Advances in Neural Information Processing Systems 32 (NeurIPS 2019).
+3. Shen, L., Kwok, J., & Liu, W. (2023). TimeDiff: Non-stationary Time Series Generation with Diffusion Models. In Advances in Neural Information Processing Systems 37 (NeurIPS 2023).
 

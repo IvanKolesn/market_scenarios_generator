@@ -2,18 +2,15 @@
 Time Diff model
 """
 
-import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 import torch
 import torch.nn as nn
 import torch.optim as optim
 import torch.nn.functional as F
 
 from einops import rearrange
-from dataclasses import dataclass
-from tqdm import trange, tqdm
-from torch.utils.data import DataLoader, TensorDataset
+from tqdm import trange
+from torch.utils.data import DataLoader
 
 
 class NoiseScheduler:
@@ -236,11 +233,13 @@ def train(model, dataloader, scheduler, config, device="cuda"):
 
         print(f"\nEpoch {epoch}, Loss: {loss.item():.4f}")
 
+
 def create_sequences(data, seq_length):
     sequences = []
     for i in range(len(data) - seq_length):
-        sequences.append(data[i:i+seq_length])
+        sequences.append(data[i : i + seq_length])
     return np.array(sequences)
+
 
 @torch.no_grad()
 def sample(model, scheduler, config, num_samples=1, device="cuda"):
